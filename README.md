@@ -9,6 +9,8 @@
 ![Level](https://img.shields.io/badge/Level-Beginner-8BC34A)
 ![Ostad](https://img.shields.io/badge/Ostad-Live%20Class-00B894)
 
+### 🚀 [Open the live demo](https://mdfarhadhossenimon.netlify.app/first-app/)
+
 </div>
 
 ---
